@@ -1,0 +1,26 @@
+name: LegendaryWeapons
+version: 1.0.0
+main: me.legendary.LegendaryPlugin
+api-version: '1.21.11'
+commands:
+  trust:
+    description: Trust or untrust a player
+    usage: /trust <username>
+  legendary:
+    description: Open the legendary weapon menu
+    permission: legendary.admin
+  ritual:
+    description: Start a weapon ritual at the block you look at
+    usage: /ritual <weapon>
+    permission: legendary.admin
+  legendboss:
+    description: Summon a weapon boss
+    usage: /legendboss <weapon>
+    permission: legendary.admin
+  config:
+    description: Change weapon damage and cooldowns
+    usage: /config [weapon] [setting] [value]
+    permission: legendary.admin
+permissions:
+  legendary.admin:
+    default: op

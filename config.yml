@@ -1,0 +1,13 @@
+# Ritual length in seconds, and whether the weapon drops when it ends
+ritual-seconds: 300
+ritual-gives-weapon: true
+# Earth Blade F ability: "self" pulls you to the block, "players" pulls everyone within 30 blocks to it
+earthblade-pull: self
+# Trinity Trident guardian beam breaks blocks
+beam-breaks-blocks: true
+boss-health: 200
+boss-drops-weapon: false
+# Coloured streaks circling players who hold a weapon
+holding-aura: true
+# How long the Dragon Destroyer ride lasts
+dragon-ride-seconds: 10
